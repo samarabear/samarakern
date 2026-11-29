@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Your Name – Personal Encyclopedia</title>
+<title>Samara Kern – Yourpedia</title>
 <style>
   :root{
     --bg:#fcfcfd; --page:#ffffff; --text:#202122; --link:#0645ad; --visited:#0b0080;
@@ -19,8 +19,10 @@
   .topbar input{margin-left:auto;padding:6px 10px;border:1px solid var(--border);border-radius:2px;
     background:var(--box);color:var(--text);width:min(260px,40%)}
   .wrap{max-width:980px;margin:0 auto;padding:0 12px}
-  .tabs{display:flex;flex-wrap:wrap;gap:2px;margin-top:16px;border-bottom:1px solid var(--border);
-    padding-left:4px}
+  .pagetitle{font-family:Georgia,"Linux Libertine","Times New Roman",serif;font-weight:normal;
+    font-size:1.9em;margin:18px 0 0}
+  .tagline{color:var(--muted);font-size:13px;margin-bottom:12px}
+  .tabs{display:flex;flex-wrap:wrap;gap:2px;margin-top:16px;border-bottom:1px solid var(--border);padding-left:4px}
   .tabs button{font:inherit;font-size:14px;background:var(--tab);color:var(--link);
     border:1px solid var(--border);border-bottom:0;padding:7px 16px;cursor:pointer;
     border-radius:3px 3px 0 0;margin-bottom:-1px}
@@ -31,12 +33,11 @@
   main{background:var(--page);border:1px solid var(--border);border-top:0;
     padding:20px 28px 40px;margin-bottom:30px;min-height:420px}
   .panel[hidden]{display:none}
-  h1,h2{font-family:Georgia,"Linux Libertine","Times New Roman",serif;font-weight:normal;
-    border-bottom:1px solid var(--border);margin:0 0 .5em}
-  h1{font-size:1.9em;padding-bottom:4px}
-  h2{font-size:1.5em;padding-bottom:2px}
+  h2{font-family:Georgia,"Linux Libertine","Times New Roman",serif;font-weight:normal;font-size:1.5em;
+    border-bottom:1px solid var(--border);margin:0 0 .5em;padding-bottom:2px}
   h3{font-size:1.15em;margin:1em 0 .3em}
-  .tagline{color:var(--muted);font-size:13px;margin-bottom:12px}
+  .notice{border:1px solid var(--border);border-left:10px solid #36c;background:var(--box);
+    padding:8px 12px;font-size:13px;margin-bottom:16px}
   .infobox{float:right;width:260px;margin:0 0 14px 20px;border:1px solid var(--border);
     background:var(--box);font-size:13px;padding:4px;line-height:1.5}
   .infobox .title{background:var(--head);text-align:center;font-weight:bold;padding:6px;font-size:15px}
@@ -47,6 +48,7 @@
   .infobox th{text-align:left;vertical-align:top;padding:4px 6px;width:38%}
   .infobox td{padding:4px 6px}
   sup a{font-size:11px}
+  .cn{font-size:11px;color:var(--link)}
   .refs{font-size:13px;padding-left:22px}
   .foot{clear:both;font-size:12px;color:var(--muted);border-top:1px solid var(--border);margin-top:28px;padding-top:10px}
   @media (max-width:760px){
@@ -64,71 +66,69 @@
 </div>
 
 <div class="wrap">
-  <h1 style="border:0;margin:18px 0 0;padding:0;font-size:1.9em">Your Name</h1>
+  <h1 class="pagetitle">Samara Kern</h1>
   <div class="tagline">From Yourpedia, the free personal encyclopedia</div>
 
   <div class="tabs" role="tablist" aria-label="Page sections">
     <button role="tab" data-tab="overview" aria-selected="true">Overview</button>
-    <button role="tab" data-tab="early-life" aria-selected="false">Early life</button>
-    <button role="tab" data-tab="career" aria-selected="false">Career</button>
-    <button role="tab" data-tab="interests" aria-selected="false">Interests</button>
+    <button role="tab" data-tab="research" aria-selected="false">Research</button>
+    <button role="tab" data-tab="next-chapter" aria-selected="false">Next chapter</button>
     <button role="tab" data-tab="contact" aria-selected="false">Contact</button>
     <button role="tab" data-tab="references" aria-selected="false">References</button>
   </div>
 
   <main>
     <section class="panel" id="overview">
-      <!-- INFOBOX: edit the rows below -->
       <aside class="infobox">
-        <div class="title">Your Name</div>
+        <div class="title">Samara Kern</div>
+        <!-- PHOTO: replace this box with <img src="photo.jpg" width="200" alt="Samara Kern"> -->
         <div class="photo">Your photo</div>
-        <div class="cap">Caption for your photo</div>
+        <div class="cap">Samara Kern, in her natural habitat (a library)</div>
         <table>
-          <tr><th>Born</th><td>1 January 2000<br>Your City</td></tr>
-          <tr><th>Residence</th><td>Newark, New Jersey</td></tr>
-          <tr><th>Occupation</th><td>Your job or title</td></tr>
-          <tr><th>Known for</th><td>The thing you want to be known for</td></tr>
-          <tr><th>Website</th><td><a href="#overview">yourdomain.com</a></td></tr>
+          <tr><th>Born</th><td>June 4, 2005 (age 21)</td></tr>
+          <tr><th>Residence</th><td>New York, New York</td></tr>
+          <tr><th>Occupation</th><td>Student; aspiring graduate student</td></tr>
+          <tr><th>Affiliation</th><td>PELTA Initiative, Baruch College</td></tr>
+          <tr><th>Known for</th><td>Working where policy, ethics, law, and AI collide</td></tr>
+          <tr><th>Website</th><td><a href="https://linkedin.com/in/samarakern">linkedin.com/in/samarakern</a></td></tr>
         </table>
       </aside>
-      <p><b>Your Name</b> (born 1 January 2000) is a <a href="#career">job title</a> based in Newark, New Jersey. They are known for something you are proud of, and have worked on projects such as <a href="#career">Project One</a> and <a href="#career">Project Two</a>.<sup><a href="#ref1">[1]</a></sup></p>
-      <p>Use the tabs above to move between sections.</p>
-      <h2>See also</h2>
-      <ul>
-        <li><a href="#overview">Another page you create</a></li>
-        <li><a href="#overview">A friend’s or collaborator’s site</a></li>
-      </ul>
+
+      <div class="notice"><b>This article is a stub.</b> Admissions committees can help by expanding it (reading the full application).</div>
+
+      <p><b>Samara Kern</b> (born June 4, 2005) is a student and aspiring graduate student based in New York, New York.<sup><a href="#ref1">[1]</a></sup> She works at the intersection of policy, ethics, law, technology, and AI: the part of the Venn diagram where most people say “someone should look into that.” She is that someone.</p>
+
+      <p>Her work includes an <a href="#research">undergraduate honors thesis</a> and her time with the <a href="#research">Policy, Ethics, Law, Technology, and AI (PELTA) Initiative</a> at Baruch College.<sup><a href="#ref2">[2]</a></sup> Her next project is <a href="#next-chapter">graduate school</a>.</p>
     </section>
 
-    <section class="panel" id="early-life" hidden>
-      <h2>Early life</h2>
-      <p>Write a few sentences about where you grew up, your school, and what first got you interested in your field.<sup><a href="#ref2">[2]</a></sup></p>
+    <section class="panel" id="research" hidden>
+      <h2>Research</h2>
+
+      <h3>Undergraduate honors thesis</h3>
+      <!-- EDIT: add one or two sentences on your thesis question and what you found -->
+      <p>Kern’s honors thesis is her most sustained piece of independent research to date: one big question, a great many sources, and no shortcuts. It is, by the author’s own account, thorough.<sup class="cn">[citation needed]</sup></p>
+
+      <h3>PELTA Initiative, Baruch College</h3>
+      <p>Kern has worked with the Policy, Ethics, Law, Technology, and AI (PELTA) Initiative at Baruch College.<sup><a href="#ref2">[2]</a></sup> The name doubles as a to-do list for the next decade of technology governance, and it is a to-do list she volunteered for.</p>
     </section>
 
-    <section class="panel" id="career" hidden>
-      <h2>Career</h2>
-      <p>Summarise your work history here, written in the third person like an encyclopedia entry.</p>
-      <h3>Project One</h3>
-      <p>Describe a project: what it was, when you did it, and what came of it.</p>
-      <h3>Project Two</h3>
-      <p>Describe another project, with a link to it if it is online.</p>
-    </section>
-
-    <section class="panel" id="interests" hidden>
-      <h2>Interests</h2>
-      <p>List hobbies, causes, or topics you care about. Link a word to another page with <code>&lt;a href="otherpage.html"&gt;</code> to build your own wiki-style web.</p>
+    <section class="panel" id="next-chapter" hidden>
+      <h2>Next chapter</h2>
+      <p>Kern is applying to graduate school. The plan is simple: take the questions she has been asking as an undergraduate and turn them into a career’s worth of answers.</p>
+      <p>Technology moves fast, and the rules around it tend to arrive late. Kern would like to be part of the reason they arrive sooner, and better.</p>
+      <div class="notice"><b>For admissions committees:</b> a fuller account of this article’s subject is available on request.</div>
     </section>
 
     <section class="panel" id="contact" hidden>
       <h2>Contact</h2>
-      <p>Add an email address or social links you are comfortable sharing publicly.</p>
+      <p>The best way to reach Samara Kern is through <a href="https://linkedin.com/in/samarakern">LinkedIn</a>. Replies typically arrive faster than peer review.</p>
     </section>
 
     <section class="panel" id="references" hidden>
       <h2>References</h2>
       <ol class="refs">
-        <li id="ref1">Source or link for the first claim, such as an article, award page, or project page.</li>
-        <li id="ref2">Source for the second claim, such as a school page or interview.</li>
+        <li id="ref1"><a href="https://linkedin.com/in/samarakern">Samara Kern</a>, LinkedIn profile.</li>
+        <li id="ref2">Policy, Ethics, Law, Technology, and AI (PELTA) Initiative, Baruch College.</li>
       </ol>
     </section>
 
@@ -147,8 +147,7 @@
 
   function fromHash(){
     var h = location.hash.slice(1);
-    if(!h){ show('overview'); return; }
-    var el = document.getElementById(h);
+    var el = h ? document.getElementById(h) : null;
     if(!el){ show('overview'); return; }
     var panel = el.closest('.panel');
     show(panel ? panel.id : 'overview');
