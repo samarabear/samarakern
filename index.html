@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your Name – Personal Encyclopedia</title>
+<style>
+  :root{
+    --bg:#fcfcfd; --page:#ffffff; --text:#202122; --link:#0645ad; --visited:#0b0080;
+    --border:#c8ccd1; --box:#fafbfc; --head:#eef1f5; --muted:#6b7077; --tab:#f3f5f8;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);
+    font:15px/1.65 -apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+  a{color:var(--link);text-decoration:none} a:visited{color:var(--visited)} a:hover{text-decoration:underline}
+  .topbar{display:flex;align-items:center;gap:16px;padding:10px 20px;background:var(--page);
+    border-bottom:1px solid var(--border)}
+  .logo{font-family:Georgia,"Linux Libertine","Times New Roman",serif;font-size:20px;font-weight:bold}
+  .topbar input{margin-left:auto;padding:6px 10px;border:1px solid var(--border);border-radius:2px;
+    background:var(--box);color:var(--text);width:min(260px,40%)}
+  .wrap{max-width:980px;margin:0 auto;padding:0 12px}
+  .tabs{display:flex;flex-wrap:wrap;gap:2px;margin-top:16px;border-bottom:1px solid var(--border);
+    padding-left:4px}
+  .tabs button{font:inherit;font-size:14px;background:var(--tab);color:var(--link);
+    border:1px solid var(--border);border-bottom:0;padding:7px 16px;cursor:pointer;
+    border-radius:3px 3px 0 0;margin-bottom:-1px}
+  .tabs button:hover{background:var(--head)}
+  .tabs button[aria-selected="true"]{background:var(--page);color:var(--text);font-weight:bold;
+    border-bottom:1px solid var(--page)}
+  .tabs button:focus-visible{outline:2px solid var(--link);outline-offset:-2px}
+  main{background:var(--page);border:1px solid var(--border);border-top:0;
+    padding:20px 28px 40px;margin-bottom:30px;min-height:420px}
+  .panel[hidden]{display:none}
+  h1,h2{font-family:Georgia,"Linux Libertine","Times New Roman",serif;font-weight:normal;
+    border-bottom:1px solid var(--border);margin:0 0 .5em}
+  h1{font-size:1.9em;padding-bottom:4px}
+  h2{font-size:1.5em;padding-bottom:2px}
+  h3{font-size:1.15em;margin:1em 0 .3em}
+  .tagline{color:var(--muted);font-size:13px;margin-bottom:12px}
+  .infobox{float:right;width:260px;margin:0 0 14px 20px;border:1px solid var(--border);
+    background:var(--box);font-size:13px;padding:4px;line-height:1.5}
+  .infobox .title{background:var(--head);text-align:center;font-weight:bold;padding:6px;font-size:15px}
+  .infobox .photo{display:block;margin:8px auto;width:200px;height:200px;background:var(--head);
+    border:1px solid var(--border);text-align:center;line-height:200px;color:var(--muted)}
+  .infobox .cap{text-align:center;font-size:12px;margin-bottom:6px}
+  .infobox table{width:100%;border-collapse:collapse}
+  .infobox th{text-align:left;vertical-align:top;padding:4px 6px;width:38%}
+  .infobox td{padding:4px 6px}
+  sup a{font-size:11px}
+  .refs{font-size:13px;padding-left:22px}
+  .foot{clear:both;font-size:12px;color:var(--muted);border-top:1px solid var(--border);margin-top:28px;padding-top:10px}
+  @media (max-width:760px){
+    main{padding:16px}
+    .infobox{float:none;width:100%;margin:0 0 14px}
+    .tabs button{padding:7px 11px;font-size:13px}
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <span class="logo">Yourpedia</span>
+  <input type="search" placeholder="Search Yourpedia" aria-label="Search">
+</div>
+
+<div class="wrap">
+  <h1 style="border:0;margin:18px 0 0;padding:0;font-size:1.9em">Your Name</h1>
+  <div class="tagline">From Yourpedia, the free personal encyclopedia</div>
+
+  <div class="tabs" role="tablist" aria-label="Page sections">
+    <button role="tab" data-tab="overview" aria-selected="true">Overview</button>
+    <button role="tab" data-tab="early-life" aria-selected="false">Early life</button>
+    <button role="tab" data-tab="career" aria-selected="false">Career</button>
+    <button role="tab" data-tab="interests" aria-selected="false">Interests</button>
+    <button role="tab" data-tab="contact" aria-selected="false">Contact</button>
+    <button role="tab" data-tab="references" aria-selected="false">References</button>
+  </div>
+
+  <main>
+    <section class="panel" id="overview">
+      <!-- INFOBOX: edit the rows below -->
+      <aside class="infobox">
+        <div class="title">Your Name</div>
+        <div class="photo">Your photo</div>
+        <div class="cap">Caption for your photo</div>
+        <table>
+          <tr><th>Born</th><td>1 January 2000<br>Your City</td></tr>
+          <tr><th>Residence</th><td>Newark, New Jersey</td></tr>
+          <tr><th>Occupation</th><td>Your job or title</td></tr>
+          <tr><th>Known for</th><td>The thing you want to be known for</td></tr>
+          <tr><th>Website</th><td><a href="#overview">yourdomain.com</a></td></tr>
+        </table>
+      </aside>
+      <p><b>Your Name</b> (born 1 January 2000) is a <a href="#career">job title</a> based in Newark, New Jersey. They are known for something you are proud of, and have worked on projects such as <a href="#career">Project One</a> and <a href="#career">Project Two</a>.<sup><a href="#ref1">[1]</a></sup></p>
+      <p>Use the tabs above to move between sections.</p>
+      <h2>See also</h2>
+      <ul>
+        <li><a href="#overview">Another page you create</a></li>
+        <li><a href="#overview">A friend’s or collaborator’s site</a></li>
+      </ul>
+    </section>
+
+    <section class="panel" id="early-life" hidden>
+      <h2>Early life</h2>
+      <p>Write a few sentences about where you grew up, your school, and what first got you interested in your field.<sup><a href="#ref2">[2]</a></sup></p>
+    </section>
+
+    <section class="panel" id="career" hidden>
+      <h2>Career</h2>
+      <p>Summarise your work history here, written in the third person like an encyclopedia entry.</p>
+      <h3>Project One</h3>
+      <p>Describe a project: what it was, when you did it, and what came of it.</p>
+      <h3>Project Two</h3>
+      <p>Describe another project, with a link to it if it is online.</p>
+    </section>
+
+    <section class="panel" id="interests" hidden>
+      <h2>Interests</h2>
+      <p>List hobbies, causes, or topics you care about. Link a word to another page with <code>&lt;a href="otherpage.html"&gt;</code> to build your own wiki-style web.</p>
+    </section>
+
+    <section class="panel" id="contact" hidden>
+      <h2>Contact</h2>
+      <p>Add an email address or social links you are comfortable sharing publicly.</p>
+    </section>
+
+    <section class="panel" id="references" hidden>
+      <h2>References</h2>
+      <ol class="refs">
+        <li id="ref1">Source or link for the first claim, such as an article, award page, or project page.</li>
+        <li id="ref2">Source for the second claim, such as a school page or interview.</li>
+      </ol>
+    </section>
+
+    <div class="foot">This page was last edited on 29 November 2026.</div>
+  </main>
+</div>
+
+<script>
+  var tabs = document.querySelectorAll('.tabs button');
+  var panels = document.querySelectorAll('.panel');
+
+  function show(id){
+    panels.forEach(function(p){ p.hidden = (p.id !== id); });
+    tabs.forEach(function(t){ t.setAttribute('aria-selected', t.dataset.tab === id ? 'true' : 'false'); });
+  }
+
+  function fromHash(){
+    var h = location.hash.slice(1);
+    if(!h){ show('overview'); return; }
+    var el = document.getElementById(h);
+    if(!el){ show('overview'); return; }
+    var panel = el.closest('.panel');
+    show(panel ? panel.id : 'overview');
+    window.scrollTo(0, 0);
+  }
+
+  tabs.forEach(function(t){
+    t.addEventListener('click', function(){
+      show(t.dataset.tab);
+      try { history.replaceState(null, '', '#' + t.dataset.tab); } catch(e) {}
+    });
+  });
+
+  window.addEventListener('hashchange', fromHash);
+  fromHash();
+</script>
+</body>
+</html>
